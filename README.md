@@ -17,19 +17,21 @@ Each booth is a 60-second round. Hits in a row build a combo multiplier (every 2
 
 The game flows Main Menu → Boardwalk Ducks → Pixel Gallery → Score Tally, and the end screen has Play Again and Main Menu options.
 
-Controls
+Controls:
 Platform	Aim	Shoot	Pause
 Windows (mouse)	Mouse	Left click	Esc
 Windows (controller)	Left stick	Right Trigger or A (with rumble)	Start
 Web	Mouse	Click	Esc
-Mobile	Tap the targets	Tap	—
-Features
+Mobile	Tap the targets	Tap
+
+Features:
 Curly the host pops up in each booth with typewriter dialogue, voice blips and posed reactions
 90s CD-ROM look from URP settings: half render scale, nearest-neighbor upscaling, point filtering, per-vertex lighting
 LED scoreboard UI with "ghost" unlit segments
 Options: Family Friendly mode, rumble, camera lean, music and SFX volume (saved between sessions)
 Builds for Windows (with controller support), web and mobile
-Unfinished Features
+
+Unfinished Features:
 Western booth: the proposal had three booths (Ducks, an 80s arcade, and a Western with cans, a saloon and a bandit boss). I cut the Western booth to fully polish the other two instead of rushing three.
 80s arcade booth: this became the space-themed Pixel Gallery.
 Cutscenes: I planned separate 3D cutscenes with 2D characters. Instead, Curly pops up and talks inside each booth, which kept the game moving.
@@ -38,7 +40,8 @@ Add the Western booth and more themed booths
 More Curly dialogue and reactions
 Motion/gyro aiming for controllers like Joy-Cons
 More target types and booth-specific gimmicks
-Credits
+
+Credits:
 Created by: Robert Lawrence (design, programming, 3D models, character and logo art)
 Music: Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: "Waltz of the Carnies", "Lobby Time", "Meatball Parade", "Grand Le Chase", "Pixel Peeker Polka - faster", "Space Fighter Loop", "Balloon Game"
 Sound effects: Pixabay (pixabay.com), plus original sounds made in jsfxr
